@@ -1,0 +1,301 @@
+EmployeeID,Age,CF_age band,Gender,Department,JobRole,EducationField,MaritalStatus,MonthlyIncome,PercentSalaryHike,JobSatisfaction,WorkLifeBalance,DistanceFromHome,NumCompaniesWorked,TrainingTimesLastYear,Years At Company,Years Since Last Promotion,Attrition
+1001,50,45 - 54,Male,Marketing,Manager,Life Sciences,Married,14181,20,4,2,9,0,5,6,1,No
+1002,36,35 - 44,Male,Finance,Director,Human Resources,Divorced,7637,24,4,2,28,1,1,4,3,No
+1003,29,25 - 34,Male,Engineering,Financial Analyst,Marketing,Single,5104,24,2,3,12,3,2,4,2,No
+1004,42,35 - 44,Female,Finance,Marketing Lead,Technical Degree,Married,12447,16,3,1,23,7,3,5,2,Yes
+1005,40,35 - 44,Male,Sales,Manager,Life Sciences,Married,13674,23,1,3,14,0,5,5,0,No
+1006,44,35 - 44,Male,Sales,HR Manager,Human Resources,Divorced,11385,22,2,3,1,3,0,8,3,No
+1007,32,25 - 34,Female,Engineering,Director,Technical Degree,Divorced,14999,18,1,3,18,1,4,6,2,Yes
+1008,32,25 - 34,Female,Marketing,HR Manager,Human Resources,Divorced,6719,19,4,2,17,0,1,5,1,No
+1009,45,45 - 54,Male,Finance,Financial Analyst,Marketing,Divorced,5581,11,1,1,27,1,3,5,1,No
+1010,57,Over 55,Male,Finance,Software Engineer,Life Sciences,Divorced,5763,13,3,1,9,7,2,6,1,No
+1011,45,45 - 54,Female,Engineering,Sales Executive,Technical Degree,Divorced,8991,21,4,3,9,0,0,4,2,No
+1012,24,Under 25,Female,Engineering,Marketing Lead,Life Sciences,Single,13531,17,4,2,23,1,1,3,1,No
+1013,43,35 - 44,Female,Sales,Manager,Marketing,Married,14064,16,2,3,10,7,0,3,0,No
+1014,23,Under 25,Female,HR,Sales Executive,Life Sciences,Single,14312,17,3,2,19,3,5,7,3,No
+1015,45,45 - 54,Male,Engineering,Manager,Life Sciences,Single,7780,18,4,2,29,6,4,5,1,Yes
+1016,51,45 - 54,Male,HR,Marketing Lead,Medical,Divorced,7177,16,3,2,15,3,2,13,3,No
+1017,59,Over 55,Female,Engineering,HR Manager,Life Sciences,Married,18169,13,1,2,5,1,0,3,3,No
+1018,23,Under 25,Male,Marketing,Sales Executive,Human Resources,Single,9476,12,3,1,15,0,3,7,0,No
+1019,42,35 - 44,Male,Marketing,Financial Analyst,Technical Degree,Divorced,5382,22,4,2,20,2,5,6,2,No
+1020,54,45 - 54,Female,Sales,Software Engineer,Medical,Divorced,19915,17,2,2,23,3,5,6,2,No
+1021,33,25 - 34,Male,Sales,Financial Analyst,Technical Degree,Married,15508,22,4,3,25,3,2,8,0,No
+1022,43,35 - 44,Male,HR,Software Engineer,Technical Degree,Single,3634,22,3,3,28,7,5,3,2,No
+1023,46,45 - 54,Male,Engineering,Director,Marketing,Single,14996,22,3,1,2,5,3,8,1,Yes
+1024,48,45 - 54,Female,Finance,Manager,Marketing,Single,17162,21,4,3,13,2,0,9,1,No
+1025,49,45 - 54,Female,Sales,Sales Executive,Medical,Divorced,19386,11,3,2,24,1,2,12,0,No
+1026,37,35 - 44,Male,Finance,Sales Executive,Marketing,Married,17005,13,1,3,16,6,5,8,2,No
+1027,36,35 - 44,Female,Finance,Director,Marketing,Married,11397,22,4,1,15,0,5,7,3,Yes
+1028,24,Under 25,Female,Engineering,Software Engineer,Marketing,Single,15327,21,2,3,25,5,3,10,0,No
+1029,58,Over 55,Female,HR,HR Manager,Technical Degree,Divorced,17394,14,4,3,10,1,4,6,1,No
+1030,28,25 - 34,Male,Engineering,Marketing Lead,Medical,Single,5890,23,1,1,14,4,4,5,0,No
+1031,42,35 - 44,Male,Sales,Financial Analyst,Technical Degree,Married,13858,24,1,1,10,6,5,8,5,No
+1032,30,25 - 34,Female,Finance,Director,Human Resources,Divorced,11026,11,1,2,25,3,0,3,2,No
+1033,39,35 - 44,Male,Engineering,Manager,Technical Degree,Single,6306,15,1,3,14,4,2,5,2,No
+1034,25,25 - 34,Male,Engineering,Director,Human Resources,Single,3897,20,1,2,26,3,5,3,2,Yes
+1035,46,45 - 54,Male,Engineering,Financial Analyst,Life Sciences,Divorced,12277,13,2,3,23,3,1,3,2,No
+1036,35,35 - 44,Male,Sales,Financial Analyst,Life Sciences,Married,12471,12,3,3,9,4,2,7,2,No
+1037,30,25 - 34,Male,HR,Manager,Human Resources,Divorced,17896,13,1,2,25,6,4,9,2,No
+1038,47,45 - 54,Female,Engineering,Manager,Human Resources,Single,18240,18,1,3,14,7,5,2,2,No
+1039,23,Under 25,Male,Sales,Sales Executive,Technical Degree,Single,17683,16,4,3,3,4,3,8,3,No
+1040,41,35 - 44,Male,Finance,Financial Analyst,Human Resources,Single,3670,23,2,3,20,1,1,4,3,No
+1041,49,45 - 54,Male,Marketing,Marketing Lead,Medical,Single,14767,24,2,1,16,5,5,4,2,No
+1042,28,25 - 34,Female,Sales,Marketing Lead,Life Sciences,Married,16006,17,3,2,2,5,0,8,1,No
+1043,29,25 - 34,Female,Marketing,Software Engineer,Life Sciences,Married,18768,22,2,1,10,4,1,11,2,Yes
+1044,56,Over 55,Female,Engineering,Director,Human Resources,Single,19633,16,4,2,3,1,5,11,2,No
+1045,35,35 - 44,Male,Engineering,Manager,Marketing,Married,4892,16,4,2,11,7,0,3,3,No
+1046,38,35 - 44,Female,Sales,Sales Executive,Marketing,Married,6439,22,3,3,11,5,1,7,2,No
+1047,57,Over 55,Female,Marketing,Marketing Lead,Human Resources,Married,5854,13,4,2,21,1,0,9,3,No
+1048,25,25 - 34,Female,Engineering,HR Manager,Medical,Single,14577,22,1,1,21,7,0,5,4,Yes
+1049,23,Under 25,Female,Finance,Sales Executive,Marketing,Divorced,14763,23,1,1,22,1,1,5,2,No
+1050,27,25 - 34,Male,HR,Sales Executive,Human Resources,Divorced,14618,24,4,1,13,3,1,2,2,No
+1051,25,25 - 34,Female,HR,Marketing Lead,Medical,Divorced,11235,18,3,2,7,5,0,8,0,No
+1052,50,45 - 54,Female,Engineering,HR Manager,Medical,Single,5618,22,2,1,23,7,4,3,2,No
+1053,39,35 - 44,Male,Marketing,Software Engineer,Technical Degree,Married,6163,17,3,2,17,5,1,6,1,No
+1054,47,45 - 54,Male,Engineering,Marketing Lead,Medical,Married,5942,17,2,1,2,3,5,5,0,No
+1055,55,Over 55,Female,Marketing,HR Manager,Marketing,Single,4925,16,4,1,12,4,2,6,3,No
+1056,31,25 - 34,Male,Finance,Sales Executive,Marketing,Single,5972,15,4,2,25,3,3,9,1,No
+1057,57,Over 55,Female,Marketing,HR Manager,Human Resources,Divorced,14705,20,1,1,10,5,0,3,3,No
+1058,35,35 - 44,Male,Engineering,Sales Executive,Human Resources,Divorced,13640,18,2,3,18,5,0,5,4,No
+1059,52,45 - 54,Male,Finance,Director,Medical,Single,13966,15,3,2,22,6,3,2,1,Yes
+1060,36,35 - 44,Female,Sales,Marketing Lead,Life Sciences,Divorced,14138,19,4,2,27,7,4,6,0,No
+1061,29,25 - 34,Male,HR,Manager,Technical Degree,Married,18935,19,3,2,11,4,3,11,0,No
+1062,35,35 - 44,Female,Engineering,Marketing Lead,Life Sciences,Single,16145,11,1,3,16,3,1,8,2,No
+1063,44,35 - 44,Male,Engineering,Director,Medical,Single,3489,16,2,2,17,7,3,6,0,No
+1064,42,35 - 44,Female,Engineering,Financial Analyst,Medical,Married,14748,17,2,1,19,0,0,1,1,No
+1065,37,35 - 44,Male,Finance,Financial Analyst,Life Sciences,Married,6516,13,4,1,18,7,3,5,2,No
+1066,39,35 - 44,Male,Sales,Financial Analyst,Technical Degree,Married,9410,17,2,1,3,0,2,8,1,Yes
+1067,45,45 - 54,Male,Marketing,Marketing Lead,Life Sciences,Divorced,3053,21,4,2,21,4,5,10,2,No
+1068,47,45 - 54,Male,Sales,Software Engineer,Human Resources,Single,19999,21,1,1,27,3,1,9,2,No
+1069,46,45 - 54,Male,Finance,Marketing Lead,Marketing,Divorced,8944,17,2,2,26,3,3,4,0,Yes
+1070,50,45 - 54,Female,Engineering,Director,Human Resources,Married,10404,24,4,1,16,1,0,11,2,No
+1071,36,35 - 44,Male,HR,Director,Marketing,Divorced,3954,23,3,3,6,5,5,5,2,No
+1072,22,Under 25,Female,Engineering,Manager,Medical,Married,13625,21,4,3,25,2,1,8,1,No
+1073,46,45 - 54,Female,Marketing,HR Manager,Technical Degree,Divorced,4629,12,2,3,12,6,0,4,2,No
+1074,28,25 - 34,Female,HR,Marketing Lead,Life Sciences,Divorced,13973,17,1,3,11,7,4,8,1,Yes
+1075,30,25 - 34,Male,Engineering,Marketing Lead,Technical Degree,Married,9859,11,2,2,15,4,2,4,1,No
+1076,45,45 - 54,Female,HR,Sales Executive,Life Sciences,Divorced,11841,15,2,1,15,2,4,6,0,No
+1077,22,Under 25,Male,Sales,Director,Human Resources,Single,13539,19,4,3,16,7,2,4,3,No
+1078,29,25 - 34,Female,Finance,Sales Executive,Human Resources,Divorced,15682,17,3,2,10,2,3,4,0,No
+1079,45,45 - 54,Female,Engineering,Sales Executive,Life Sciences,Divorced,6278,17,2,3,12,4,1,6,1,No
+1080,32,25 - 34,Female,Marketing,Marketing Lead,Technical Degree,Single,9539,21,3,3,28,3,3,9,2,Yes
+1081,38,35 - 44,Female,Sales,Software Engineer,Life Sciences,Married,19754,23,4,2,13,4,2,4,4,No
+1082,29,25 - 34,Female,Engineering,HR Manager,Medical,Single,3857,22,3,2,4,7,2,5,2,No
+1083,56,Over 55,Male,Sales,HR Manager,Human Resources,Divorced,7886,12,4,1,7,2,2,7,1,No
+1084,56,Over 55,Female,Marketing,Director,Medical,Married,15945,18,1,1,22,5,5,9,1,Yes
+1085,54,45 - 54,Female,Engineering,Manager,Human Resources,Divorced,10485,13,3,3,2,6,0,7,3,No
+1086,26,25 - 34,Male,Marketing,Director,Human Resources,Divorced,16680,18,3,3,26,6,1,9,4,No
+1087,49,45 - 54,Male,HR,Software Engineer,Marketing,Single,19767,13,1,1,27,5,3,6,0,No
+1088,28,25 - 34,Male,Marketing,Software Engineer,Medical,Single,17397,20,3,1,27,5,3,11,2,No
+1089,30,25 - 34,Female,HR,HR Manager,Medical,Married,13744,17,1,2,27,3,4,6,4,No
+1090,29,25 - 34,Female,Engineering,Financial Analyst,Marketing,Married,7334,12,2,1,15,7,2,6,1,No
+1091,33,25 - 34,Female,HR,Sales Executive,Technical Degree,Married,15226,14,4,1,8,0,2,8,2,Yes
+1092,55,Over 55,Female,Engineering,Sales Executive,Medical,Divorced,16440,21,1,3,7,4,2,9,5,No
+1093,54,45 - 54,Female,Engineering,HR Manager,Life Sciences,Single,18020,16,3,1,15,6,3,10,3,No
+1094,44,35 - 44,Female,Finance,Director,Marketing,Single,7251,21,1,3,23,5,4,4,0,Yes
+1095,45,45 - 54,Male,Engineering,Software Engineer,Medical,Single,15180,19,3,1,14,4,0,6,4,No
+1096,58,Over 55,Male,HR,Director,Technical Degree,Married,19140,15,2,2,8,6,5,7,2,No
+1097,56,Over 55,Female,Finance,Manager,Medical,Single,3922,23,1,1,28,5,1,10,1,Yes
+1098,43,35 - 44,Female,Finance,Financial Analyst,Human Resources,Single,10957,19,2,1,12,7,0,7,3,No
+1099,48,45 - 54,Female,Engineering,HR Manager,Life Sciences,Single,18796,15,4,1,13,6,3,8,2,No
+1100,56,Over 55,Female,Marketing,Sales Executive,Marketing,Married,4230,20,3,3,11,3,5,1,1,Yes
+1101,22,Under 25,Female,Marketing,Marketing Lead,Human Resources,Single,13627,18,3,2,17,0,5,2,0,No
+1102,56,Over 55,Male,Finance,Director,Technical Degree,Married,13006,23,2,1,29,0,5,10,2,No
+1103,58,Over 55,Male,Engineering,Software Engineer,Human Resources,Single,7933,23,4,3,17,5,2,8,2,No
+1104,35,35 - 44,Female,Marketing,Marketing Lead,Human Resources,Single,17295,11,1,2,24,6,1,7,2,No
+1105,24,Under 25,Male,Engineering,Manager,Technical Degree,Single,19377,17,1,3,4,3,3,4,4,No
+1106,22,Under 25,Female,Engineering,HR Manager,Human Resources,Married,3203,14,3,3,21,1,3,9,2,No
+1107,26,25 - 34,Female,Finance,Director,Marketing,Married,19544,15,2,2,8,4,5,10,2,No
+1108,47,45 - 54,Female,Finance,Sales Executive,Medical,Single,18899,16,2,1,5,4,3,1,1,No
+1109,35,35 - 44,Male,Sales,Director,Human Resources,Divorced,6748,15,1,3,26,2,1,4,0,No
+1110,48,45 - 54,Male,Marketing,Financial Analyst,Marketing,Married,9718,22,4,3,16,3,1,2,2,No
+1111,30,25 - 34,Female,Marketing,Marketing Lead,Medical,Married,4093,11,4,1,4,6,4,5,3,No
+1112,36,35 - 44,Male,Marketing,Financial Analyst,Medical,Single,18228,22,1,1,28,7,4,2,2,No
+1113,36,35 - 44,Male,HR,Manager,Human Resources,Divorced,19034,19,1,2,22,7,0,7,3,No
+1114,47,45 - 54,Female,Engineering,Sales Executive,Marketing,Single,8710,12,2,2,29,2,1,5,2,Yes
+1115,34,25 - 34,Male,Finance,Marketing Lead,Human Resources,Married,12732,19,4,2,15,5,1,10,3,No
+1116,53,45 - 54,Male,Marketing,Manager,Technical Degree,Married,6191,20,1,1,12,6,1,3,1,No
+1117,53,45 - 54,Female,Sales,Financial Analyst,Medical,Single,3689,12,1,3,5,2,4,6,2,Yes
+1118,25,25 - 34,Female,Marketing,Financial Analyst,Human Resources,Single,5103,19,3,3,23,0,5,10,2,Yes
+1119,51,45 - 54,Male,Engineering,Marketing Lead,Medical,Divorced,3365,16,1,2,16,4,5,6,2,No
+1120,58,Over 55,Female,Engineering,Sales Executive,Marketing,Divorced,17010,21,1,1,14,6,3,5,2,No
+1121,44,35 - 44,Male,Finance,Financial Analyst,Life Sciences,Married,14767,19,4,3,10,2,5,1,1,No
+1122,36,35 - 44,Female,HR,HR Manager,Human Resources,Divorced,19103,23,2,2,7,0,2,4,4,No
+1123,50,45 - 54,Female,Finance,Manager,Human Resources,Divorced,15742,16,4,3,13,3,4,11,1,No
+1124,57,Over 55,Female,Marketing,Marketing Lead,Medical,Married,15391,16,2,3,20,2,1,4,4,No
+1125,34,25 - 34,Female,Sales,Software Engineer,Marketing,Married,7172,23,3,1,28,5,5,7,3,No
+1126,53,45 - 54,Male,Finance,Software Engineer,Technical Degree,Married,18623,21,1,1,29,5,4,3,3,No
+1127,28,25 - 34,Female,HR,Sales Executive,Marketing,Married,5378,24,3,3,5,5,5,1,1,No
+1128,43,35 - 44,Female,Finance,HR Manager,Human Resources,Single,15031,12,2,2,29,6,0,4,4,Yes
+1129,49,45 - 54,Female,Engineering,Financial Analyst,Technical Degree,Married,8669,18,4,1,3,7,1,4,3,No
+1130,23,Under 25,Male,Marketing,Software Engineer,Marketing,Married,5735,13,4,3,15,7,0,3,3,No
+1131,27,25 - 34,Male,Marketing,Sales Executive,Life Sciences,Married,12867,17,3,1,4,4,1,7,1,No
+1132,49,45 - 54,Female,Marketing,Manager,Medical,Divorced,11490,15,2,1,15,2,4,5,4,No
+1133,49,45 - 54,Female,Marketing,HR Manager,Marketing,Married,3956,13,3,1,14,3,3,8,0,No
+1134,41,35 - 44,Female,Marketing,HR Manager,Marketing,Single,12306,11,3,3,20,2,5,4,1,No
+1135,51,45 - 54,Female,Marketing,Director,Life Sciences,Single,9623,18,1,2,19,4,5,7,6,Yes
+1136,32,25 - 34,Female,Sales,Sales Executive,Human Resources,Married,17908,13,3,2,13,0,2,6,1,No
+1137,49,45 - 54,Female,HR,Sales Executive,Medical,Single,7460,12,1,2,10,4,0,10,3,Yes
+1138,46,45 - 54,Male,Marketing,Director,Marketing,Divorced,16986,11,1,1,21,5,5,7,2,Yes
+1139,54,45 - 54,Female,HR,Financial Analyst,Technical Degree,Married,15638,14,4,3,5,6,4,3,3,No
+1140,22,Under 25,Female,Marketing,Sales Executive,Marketing,Single,5850,23,1,1,27,0,3,6,2,Yes
+1141,48,45 - 54,Female,Finance,Director,Medical,Single,16299,18,1,2,23,6,4,5,2,No
+1142,34,25 - 34,Female,Marketing,Financial Analyst,Marketing,Married,13698,23,4,2,20,5,0,8,2,No
+1143,24,Under 25,Female,Engineering,Financial Analyst,Life Sciences,Single,7594,13,3,3,29,1,2,9,1,No
+1144,27,25 - 34,Female,Sales,Marketing Lead,Marketing,Married,17282,24,2,1,20,4,5,3,0,No
+1145,29,25 - 34,Male,Finance,HR Manager,Marketing,Single,19285,11,2,2,25,4,4,6,4,No
+1146,48,45 - 54,Male,Finance,Manager,Technical Degree,Divorced,17334,14,2,3,6,3,1,7,5,No
+1147,30,25 - 34,Male,Engineering,HR Manager,Life Sciences,Single,9644,19,3,1,4,2,3,11,1,No
+1148,58,Over 55,Male,Marketing,HR Manager,Life Sciences,Single,5850,23,1,1,2,0,4,7,7,No
+1149,54,45 - 54,Male,Sales,Marketing Lead,Marketing,Married,17933,11,2,2,22,7,3,7,2,Yes
+1150,45,45 - 54,Male,Finance,Financial Analyst,Technical Degree,Single,3165,22,3,2,16,6,5,5,2,No
+1151,36,35 - 44,Female,Sales,Financial Analyst,Marketing,Married,13701,24,1,1,18,0,1,3,2,No
+1152,53,45 - 54,Female,Finance,Sales Executive,Marketing,Divorced,3919,21,4,1,5,3,2,4,2,No
+1153,53,45 - 54,Female,Marketing,Marketing Lead,Medical,Married,11305,12,2,2,22,3,2,9,3,No
+1154,45,45 - 54,Female,Finance,Sales Executive,Medical,Married,18715,19,1,1,4,6,1,4,2,No
+1155,33,25 - 34,Female,Finance,Marketing Lead,Technical Degree,Single,6839,12,2,2,13,7,3,10,1,No
+1156,23,Under 25,Female,HR,Sales Executive,Human Resources,Divorced,14618,23,2,1,19,2,5,7,0,No
+1157,24,Under 25,Male,Marketing,Software Engineer,Medical,Married,16519,13,2,2,23,6,4,6,0,No
+1158,58,Over 55,Female,Engineering,Director,Human Resources,Single,13776,17,1,3,2,6,1,4,1,No
+1159,38,35 - 44,Male,Engineering,HR Manager,Life Sciences,Single,3067,13,3,2,13,5,0,7,4,No
+1160,23,Under 25,Male,Marketing,HR Manager,Medical,Married,12788,19,1,2,11,7,3,7,4,Yes
+1161,23,Under 25,Female,Engineering,Manager,Medical,Single,8660,16,2,3,22,2,2,10,4,No
+1162,49,45 - 54,Female,Marketing,Director,Technical Degree,Married,7478,13,1,1,29,4,1,3,2,Yes
+1163,44,35 - 44,Female,Engineering,Financial Analyst,Human Resources,Married,11210,19,4,3,4,5,2,3,3,Yes
+1164,58,Over 55,Female,HR,Manager,Medical,Married,13922,11,3,2,22,1,3,6,1,No
+1165,53,45 - 54,Female,Engineering,Software Engineer,Medical,Divorced,6521,20,1,1,20,7,2,7,3,Yes
+1166,54,45 - 54,Female,Finance,Manager,Technical Degree,Married,3572,13,4,3,20,2,1,4,4,No
+1167,22,Under 25,Female,Marketing,HR Manager,Technical Degree,Single,10082,11,3,1,15,3,3,5,1,No
+1168,40,35 - 44,Male,Sales,Financial Analyst,Human Resources,Divorced,8395,12,4,1,4,5,0,4,1,No
+1169,23,Under 25,Female,Sales,Software Engineer,Life Sciences,Single,18407,22,3,3,9,2,1,12,2,Yes
+1170,47,45 - 54,Female,Marketing,HR Manager,Life Sciences,Divorced,14094,18,1,1,7,0,4,7,2,Yes
+1171,53,45 - 54,Male,HR,Director,Marketing,Divorced,3650,17,4,3,19,6,5,11,1,No
+1172,27,25 - 34,Female,Engineering,Sales Executive,Medical,Divorced,8741,12,2,2,19,1,1,8,4,No
+1173,53,45 - 54,Female,HR,Marketing Lead,Human Resources,Divorced,16281,12,4,1,6,4,3,10,1,Yes
+1174,25,25 - 34,Male,Sales,Software Engineer,Medical,Single,9838,19,3,2,6,6,5,5,2,No
+1175,32,25 - 34,Female,Marketing,Financial Analyst,Human Resources,Married,6262,23,1,2,20,0,1,9,3,No
+1176,38,35 - 44,Female,Marketing,Manager,Human Resources,Single,7996,23,3,1,15,0,0,4,2,No
+1177,59,Over 55,Female,HR,Director,Human Resources,Married,14826,16,4,3,15,1,0,9,1,No
+1178,45,45 - 54,Female,HR,Manager,Medical,Single,5827,15,4,1,25,4,4,5,2,No
+1179,26,25 - 34,Female,Engineering,Software Engineer,Technical Degree,Divorced,17211,20,2,2,20,3,2,6,1,No
+1180,55,Over 55,Female,Finance,Director,Medical,Divorced,8232,16,1,2,9,5,5,2,2,No
+1181,27,25 - 34,Male,Finance,Financial Analyst,Human Resources,Married,5217,19,1,3,4,7,3,9,3,No
+1182,43,35 - 44,Female,Engineering,Software Engineer,Marketing,Married,17232,21,4,1,18,4,3,8,0,No
+1183,32,25 - 34,Female,Finance,Financial Analyst,Life Sciences,Single,17026,17,1,2,18,7,2,5,3,Yes
+1184,37,35 - 44,Male,Sales,Manager,Human Resources,Married,16878,20,2,2,5,2,0,4,2,No
+1185,54,45 - 54,Male,Finance,HR Manager,Marketing,Single,9837,20,3,2,20,0,0,3,2,Yes
+1186,30,25 - 34,Female,Engineering,Director,Technical Degree,Married,10031,24,1,3,23,2,1,5,0,Yes
+1187,27,25 - 34,Male,Finance,Sales Executive,Human Resources,Married,17806,19,4,2,11,3,4,9,2,No
+1188,37,35 - 44,Female,Marketing,HR Manager,Marketing,Married,6716,14,3,2,5,2,5,6,2,No
+1189,50,45 - 54,Female,HR,Sales Executive,Human Resources,Divorced,6414,12,3,1,22,4,4,6,2,Yes
+1190,24,Under 25,Male,Sales,Manager,Medical,Divorced,3570,22,2,1,26,2,4,5,3,No
+1191,41,35 - 44,Female,Marketing,Director,Marketing,Single,16288,18,4,2,4,3,1,6,2,No
+1192,57,Over 55,Female,Marketing,HR Manager,Medical,Married,3917,14,1,2,29,3,4,2,1,No
+1193,40,35 - 44,Male,Engineering,HR Manager,Medical,Single,13066,23,4,1,12,3,2,6,1,Yes
+1194,47,45 - 54,Male,HR,Software Engineer,Marketing,Married,9982,19,3,3,2,4,1,5,0,Yes
+1195,24,Under 25,Male,HR,Marketing Lead,Life Sciences,Divorced,9336,14,4,3,13,3,2,5,2,No
+1196,40,35 - 44,Male,Sales,Manager,Marketing,Divorced,19999,18,1,3,10,0,1,4,0,Yes
+1197,41,35 - 44,Female,Engineering,Financial Analyst,Life Sciences,Married,12941,19,1,3,9,6,4,8,1,No
+1198,53,45 - 54,Male,Sales,Manager,Human Resources,Married,15380,23,2,3,10,3,2,9,1,No
+1199,28,25 - 34,Male,Finance,Financial Analyst,Human Resources,Divorced,14667,19,1,3,7,2,2,3,0,Yes
+1200,54,45 - 54,Male,Marketing,Director,Marketing,Divorced,7529,20,1,3,4,5,2,7,3,No
+1201,39,35 - 44,Male,Sales,Financial Analyst,Human Resources,Single,15192,14,4,3,19,2,1,8,2,No
+1202,22,Under 25,Male,Marketing,Sales Executive,Technical Degree,Divorced,11566,11,4,1,10,5,3,5,2,No
+1203,32,25 - 34,Female,Engineering,Financial Analyst,Medical,Married,10226,13,3,3,3,2,4,5,1,No
+1204,49,45 - 54,Male,Finance,Financial Analyst,Medical,Single,8162,19,2,3,25,4,2,3,3,No
+1205,46,45 - 54,Female,Engineering,Software Engineer,Life Sciences,Married,19590,14,4,3,21,2,5,6,3,Yes
+1206,44,35 - 44,Male,Finance,HR Manager,Human Resources,Single,4319,15,1,2,29,4,3,4,2,No
+1207,52,45 - 54,Male,Finance,Manager,Life Sciences,Married,4141,17,3,1,19,4,5,6,1,No
+1208,51,45 - 54,Male,Marketing,Manager,Medical,Divorced,7627,15,4,1,21,3,4,9,4,No
+1209,56,Over 55,Male,Engineering,Director,Medical,Married,17501,14,2,1,2,0,4,4,3,No
+1210,28,25 - 34,Male,Engineering,Director,Human Resources,Single,5690,12,2,3,27,5,2,9,2,No
+1211,37,35 - 44,Male,Sales,Financial Analyst,Technical Degree,Married,10323,12,3,3,20,3,2,2,2,No
+1212,47,45 - 54,Male,Engineering,Marketing Lead,Technical Degree,Single,6255,23,3,2,10,3,1,5,1,No
+1213,23,Under 25,Male,Sales,Manager,Human Resources,Married,8213,23,3,1,2,6,3,9,0,No
+1214,22,Under 25,Female,HR,Director,Human Resources,Divorced,7108,14,3,3,2,4,3,7,1,No
+1215,33,25 - 34,Male,HR,Financial Analyst,Life Sciences,Divorced,12802,20,3,1,28,4,2,8,4,No
+1216,26,25 - 34,Female,HR,Director,Human Resources,Married,14413,23,1,2,24,5,4,3,1,No
+1217,58,Over 55,Male,Engineering,Sales Executive,Technical Degree,Married,17995,20,1,2,17,2,2,4,0,No
+1218,53,45 - 54,Female,Engineering,Sales Executive,Human Resources,Married,15583,23,4,2,16,2,4,11,2,No
+1219,30,25 - 34,Male,Sales,Director,Life Sciences,Single,8021,19,2,1,16,7,4,7,1,No
+1220,56,Over 55,Male,Finance,Sales Executive,Life Sciences,Married,9582,18,1,3,14,3,2,2,2,Yes
+1221,40,35 - 44,Male,Sales,Director,Life Sciences,Married,16455,13,1,3,7,7,0,5,4,No
+1222,37,35 - 44,Female,HR,Financial Analyst,Life Sciences,Single,16117,24,1,2,21,1,3,6,2,No
+1223,24,Under 25,Female,Sales,Software Engineer,Marketing,Divorced,4262,19,4,3,11,1,5,3,2,No
+1224,41,35 - 44,Female,Finance,Marketing Lead,Human Resources,Married,10382,24,3,2,24,7,4,6,3,No
+1225,45,45 - 54,Female,Engineering,Financial Analyst,Medical,Married,6327,15,4,1,1,2,4,4,1,No
+1226,54,45 - 54,Male,Sales,Software Engineer,Human Resources,Divorced,13020,21,2,2,11,1,0,8,1,No
+1227,45,45 - 54,Male,HR,Software Engineer,Marketing,Divorced,19848,13,2,1,23,6,5,4,4,No
+1228,32,25 - 34,Male,HR,Manager,Life Sciences,Single,17062,15,2,2,21,2,1,5,1,Yes
+1229,29,25 - 34,Female,Engineering,Financial Analyst,Marketing,Married,9774,23,2,3,4,4,0,6,1,No
+1230,57,Over 55,Male,Sales,Financial Analyst,Technical Degree,Married,18160,20,1,3,7,3,5,5,1,No
+1231,59,Over 55,Female,Finance,Director,Technical Degree,Single,4230,23,1,2,26,0,0,9,3,Yes
+1232,41,35 - 44,Female,Engineering,Software Engineer,Human Resources,Divorced,12076,14,4,3,15,3,4,9,3,No
+1233,56,Over 55,Female,Sales,Software Engineer,Human Resources,Single,6805,18,3,3,18,7,3,9,3,No
+1234,46,45 - 54,Female,Marketing,Software Engineer,Medical,Divorced,17715,23,2,3,12,2,0,4,1,No
+1235,56,Over 55,Female,HR,Director,Medical,Single,8750,22,4,1,17,7,1,2,0,No
+1236,46,45 - 54,Male,Finance,Manager,Technical Degree,Divorced,18627,15,1,3,1,6,2,6,1,Yes
+1237,50,45 - 54,Female,Finance,Financial Analyst,Life Sciences,Single,16232,20,1,1,11,2,5,4,2,Yes
+1238,39,35 - 44,Female,Finance,Software Engineer,Marketing,Divorced,6135,22,3,2,28,3,0,4,1,No
+1239,39,35 - 44,Male,HR,Sales Executive,Medical,Divorced,9953,18,3,3,1,6,0,7,3,No
+1240,23,Under 25,Female,Sales,Financial Analyst,Medical,Divorced,4546,19,3,3,15,6,1,5,3,No
+1241,56,Over 55,Female,Engineering,Director,Life Sciences,Divorced,18457,14,4,3,28,6,3,5,3,No
+1242,37,35 - 44,Male,Sales,Manager,Life Sciences,Divorced,5411,17,1,2,21,5,0,11,2,Yes
+1243,57,Over 55,Male,Engineering,Sales Executive,Human Resources,Married,17113,12,1,1,10,2,0,6,2,No
+1244,54,45 - 54,Male,Finance,Director,Marketing,Divorced,7145,16,3,1,7,1,3,6,1,No
+1245,25,25 - 34,Female,Sales,HR Manager,Life Sciences,Married,5775,18,2,3,2,1,1,4,4,No
+1246,54,45 - 54,Male,Finance,Financial Analyst,Medical,Divorced,16193,22,3,2,10,2,5,5,2,No
+1247,35,35 - 44,Male,Marketing,HR Manager,Medical,Married,15851,17,4,2,24,2,5,2,2,No
+1248,42,35 - 44,Male,Finance,Director,Technical Degree,Married,16070,17,3,2,4,5,0,7,2,No
+1249,41,35 - 44,Female,Finance,Director,Life Sciences,Single,6970,18,3,2,12,1,3,4,1,No
+1250,29,25 - 34,Male,Engineering,Director,Human Resources,Divorced,17119,17,4,2,19,2,0,4,1,No
+1251,28,25 - 34,Female,Marketing,Software Engineer,Marketing,Single,7331,15,3,1,26,2,2,10,0,No
+1252,24,Under 25,Female,Finance,Manager,Human Resources,Single,13295,17,1,1,11,7,5,6,3,No
+1253,38,35 - 44,Male,Finance,Software Engineer,Medical,Divorced,4942,23,2,1,8,5,4,3,2,No
+1254,54,45 - 54,Female,Marketing,Manager,Human Resources,Single,19575,24,3,3,18,5,2,9,2,No
+1255,33,25 - 34,Female,Marketing,Marketing Lead,Medical,Divorced,16404,20,4,2,11,3,0,5,2,No
+1256,43,35 - 44,Male,Sales,Software Engineer,Medical,Single,3861,13,2,3,11,5,1,8,2,No
+1257,43,35 - 44,Female,Engineering,HR Manager,Medical,Divorced,12275,15,4,2,13,0,5,6,3,No
+1258,51,45 - 54,Male,Marketing,Manager,Medical,Divorced,7134,17,2,1,3,1,4,5,2,No
+1259,59,Over 55,Female,Marketing,Software Engineer,Medical,Divorced,14803,19,2,3,12,3,2,5,3,No
+1260,59,Over 55,Female,HR,Financial Analyst,Technical Degree,Married,18408,12,3,1,3,0,5,5,5,Yes
+1261,29,25 - 34,Male,Marketing,Director,Human Resources,Single,19351,14,1,2,10,2,3,3,1,No
+1262,48,45 - 54,Male,Engineering,Manager,Technical Degree,Married,7131,22,3,2,27,7,1,7,3,No
+1263,48,45 - 54,Female,Finance,Manager,Technical Degree,Single,15057,17,4,2,17,7,2,6,1,No
+1264,55,Over 55,Female,Finance,Software Engineer,Life Sciences,Single,14349,11,4,1,22,2,3,5,2,Yes
+1265,42,35 - 44,Male,Finance,Marketing Lead,Life Sciences,Single,14486,23,2,2,2,3,0,9,0,No
+1266,51,45 - 54,Female,Finance,Software Engineer,Life Sciences,Married,8457,12,2,1,17,5,3,7,1,No
+1267,54,45 - 54,Female,HR,HR Manager,Marketing,Single,9079,19,1,3,16,6,2,3,1,No
+1268,49,45 - 54,Female,Marketing,HR Manager,Life Sciences,Married,15453,23,3,2,2,7,2,9,2,No
+1269,54,45 - 54,Female,Finance,Manager,Human Resources,Divorced,15158,20,4,2,28,6,0,6,6,No
+1270,26,25 - 34,Male,Sales,Manager,Technical Degree,Single,18735,17,2,2,22,2,3,11,1,No
+1271,40,35 - 44,Male,Finance,Software Engineer,Human Resources,Single,18830,22,1,3,20,6,3,2,2,No
+1272,25,25 - 34,Male,Marketing,HR Manager,Life Sciences,Divorced,18125,20,4,2,6,4,0,1,1,No
+1273,56,Over 55,Male,Finance,HR Manager,Marketing,Divorced,14905,17,2,1,28,3,3,5,3,Yes
+1274,38,35 - 44,Male,HR,Marketing Lead,Marketing,Single,15298,16,4,1,25,0,5,4,3,No
+1275,49,45 - 54,Male,Engineering,Financial Analyst,Technical Degree,Divorced,5011,13,1,2,29,3,0,6,1,No
+1276,51,45 - 54,Female,Engineering,Marketing Lead,Human Resources,Married,6373,20,1,2,10,1,1,3,1,Yes
+1277,50,45 - 54,Male,Marketing,Sales Executive,Medical,Married,13335,13,4,3,28,5,2,4,3,Yes
+1278,27,25 - 34,Female,Engineering,Director,Human Resources,Single,13692,12,3,3,10,5,1,4,3,No
+1279,56,Over 55,Female,Engineering,Marketing Lead,Life Sciences,Married,17527,21,4,3,8,3,5,3,0,No
+1280,58,Over 55,Female,Sales,Software Engineer,Medical,Married,15773,16,2,2,1,2,5,12,2,No
+1281,45,45 - 54,Male,Marketing,Financial Analyst,Marketing,Single,4289,14,3,3,13,2,4,2,2,Yes
+1282,50,45 - 54,Female,Marketing,Software Engineer,Technical Degree,Divorced,4447,15,2,3,24,4,4,4,4,No
+1283,52,45 - 54,Male,Engineering,Director,Technical Degree,Single,17139,13,4,1,9,4,4,6,2,No
+1284,56,Over 55,Female,Engineering,Sales Executive,Marketing,Married,16757,16,3,3,22,5,0,8,2,Yes
+1285,54,45 - 54,Female,Engineering,Financial Analyst,Life Sciences,Single,8462,21,2,1,10,4,3,7,2,No
+1286,42,35 - 44,Male,HR,Manager,Marketing,Single,10657,22,4,1,15,7,5,3,1,No
+1287,53,45 - 54,Female,Finance,HR Manager,Life Sciences,Married,7920,13,4,3,5,7,1,5,1,No
+1288,44,35 - 44,Female,HR,Marketing Lead,Medical,Married,13345,24,3,1,22,0,1,7,1,Yes
+1289,54,45 - 54,Female,Marketing,Software Engineer,Marketing,Single,11417,24,4,2,16,4,1,7,4,No
+1290,24,Under 25,Female,Sales,Sales Executive,Life Sciences,Married,8208,18,1,2,13,0,1,2,2,No
+1291,39,35 - 44,Male,Finance,HR Manager,Medical,Married,3687,19,2,3,22,4,4,4,2,Yes
+1292,46,45 - 54,Female,Sales,Marketing Lead,Marketing,Married,19913,14,2,2,25,5,1,9,0,No
+1293,52,45 - 54,Female,Marketing,HR Manager,Technical Degree,Married,16223,19,4,1,20,5,3,7,4,Yes
+1294,24,Under 25,Male,Marketing,Marketing Lead,Marketing,Married,11080,22,4,2,18,0,4,7,2,No
+1295,45,45 - 54,Female,Sales,Manager,Human Resources,Married,12486,17,1,3,11,3,1,4,4,Yes
+1296,53,45 - 54,Female,Sales,Financial Analyst,Marketing,Divorced,9094,13,3,3,27,5,0,11,2,No
+1297,43,35 - 44,Female,Sales,HR Manager,Human Resources,Single,10692,17,4,1,9,3,2,7,5,No
+1298,44,35 - 44,Female,Marketing,HR Manager,Medical,Married,14088,24,4,3,16,2,2,7,2,No
+1299,23,Under 25,Male,Engineering,HR Manager,Marketing,Single,6103,11,4,2,2,7,2,6,2,No
+1300,48,45 - 54,Female,Sales,Financial Analyst,Medical,Divorced,5440,13,4,3,26,0,4,9,3,No
